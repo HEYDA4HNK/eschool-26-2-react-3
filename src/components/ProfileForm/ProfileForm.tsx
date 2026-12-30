@@ -26,7 +26,6 @@ const EMPTY_VALUES = {
 export const ProfileForm = ({ scenario, onResponse } : { scenario : Scenario, onResponse : React.Dispatch<React.SetStateAction<Scene>> }) => {
     const {
         register,
-        control,
         handleSubmit,
         watch,
         setError,
@@ -117,7 +116,7 @@ export const ProfileForm = ({ scenario, onResponse } : { scenario : Scenario, on
             </section>
             <div className="profile-form__final">
                 <CheckboxField id="consent" label="Согласие на обработку персональных данных" error={errors.consent?.message} {...register("consent")}/>
-                <button>Отправить</button>
+                <button disabled={isSubmitting}>Отправить</button>
             </div>
         </form>
     );

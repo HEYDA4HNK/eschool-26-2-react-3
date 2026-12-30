@@ -69,13 +69,6 @@ export const profileSchema = profileFields.superRefine((data, ctx) => {
             });
         }
         else{
-            if(!firstSymbolRegex.test(data.middleName)){
-                ctx.addIssue({
-                code: "custom",
-                message: "Первый символ должен быть заглавным на кириллице",
-                path: ['middleName'],
-                });
-            }
             if(!allSymbolRegex.test(data.middleName)){
                 ctx.addIssue({
                 code: "custom",

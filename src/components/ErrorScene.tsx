@@ -1,7 +1,7 @@
 
 export const ErrorScene = ({message} : { message : string }) => {
     return (
-        <div>
+        <div className="message-scene">
             {message}
         </div>
     );

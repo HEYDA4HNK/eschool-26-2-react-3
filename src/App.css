@@ -288,7 +288,16 @@ button:hover{
     background-color: #2e4997;
 }
 
-button:active{
+button:not(:disabled):active{
     background-color: #b0c4ff;
     transform: scale(1.05);
+}
+
+button:disabled{
+    background-color: #b0c4ff;
+    cursor:wait;
+}
+
+.message-scene{
+    padding: 20px;
 }
